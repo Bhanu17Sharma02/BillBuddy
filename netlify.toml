@@ -1,0 +1,9 @@
+[build]
+  publish = "."
+
+# Make sure Netlify serves .xlsx with the correct MIME type so fetch() works
+[[headers]]
+  for = "/template.xlsx"
+  [headers.values]
+    Content-Type = "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+    Cache-Control = "public, max-age=3600"
