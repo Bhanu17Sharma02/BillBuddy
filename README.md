@@ -1,4 +1,4 @@
-# BillBuddy
+# BillBuddy | Vibe Code
 
 **Reimbursement, simplified.** An internal tool by Tarento Technologies.
 
